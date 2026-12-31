@@ -2,7 +2,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "LottieHaishinKit",
+    name: "LottieScreenObjects",
     platforms: [
         .iOS(.v15),
         .tvOS(.v15),
@@ -10,7 +10,7 @@ let package = Package(
         .macOS(.v12),
         .visionOS("1.3")
     ],
-    products: [.library(name: "LottieHaishinKit", targets: ["LottieHaishinKit"])],
+    products: [.library(name: "LottieScreenObjects", targets: ["LottieScreenObjects"])],
     dependencies: [
         // Switch to a version requirement when HaishinKit 2.4.0 is released.
         .package(url: "https://github.com/HaishinKit/HaishinKit.swift.git", revision: "8a23a16234ea28a240b0ab2cd15af3b569b924c7"),
@@ -19,14 +19,14 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "LottieHaishinKit",
+            name: "LottieScreenObjects",
             dependencies: [.product(name: "HaishinKit", package: "HaishinKit.swift"), .product(name: "Lottie", package: "lottie-ios")],
             path: "Sources",
             swiftSettings: [.enableUpcomingFeature("ExistentialAny")]
         ),
         .testTarget(
-            name: "LottieHaishinKitTests",
-            dependencies: ["LottieHaishinKit", .product(name: "HaishinKit", package: "HaishinKit.swift"), .product(name: "Lottie", package: "lottie-ios")],
+            name: "LottieScreenObjectsTests",
+            dependencies: ["LottieScreenObjects", .product(name: "HaishinKit", package: "HaishinKit.swift"), .product(name: "Lottie", package: "lottie-ios")],
             path: "Tests",
             resources: [.process("Fixtures")],
             swiftSettings: [.enableUpcomingFeature("ExistentialAny")]
