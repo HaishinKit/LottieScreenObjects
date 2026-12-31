@@ -5,7 +5,7 @@ import Lottie
 import Testing
 
 @testable import HaishinKit
-@testable import LottieHaishinKit
+@testable import LottieScreenObjects
 
 @ScreenActor
 struct LottieScreenObjectTests {

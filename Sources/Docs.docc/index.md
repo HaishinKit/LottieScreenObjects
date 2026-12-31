@@ -1,10 +1,10 @@
-# ``LottieHaishinKit``
+# ``LottieScreenObjects``
 
 Composite Lottie animations over video using HaishinKit's screen API.
 
 @Metadata {
-    @PageImage(purpose: icon, source: "lottiehaishinkit-icon.svg", alt: "Lottie animation composition")
-    @PageImage(purpose: card, source: "lottiehaishinkit-card.svg", alt: "Lottie animation composition")
+    @PageImage(purpose: icon, source: "lottiescreenobjects-icon.svg", alt: "Lottie animation composition")
+    @PageImage(purpose: card, source: "lottiescreenobjects-card.svg", alt: "Lottie animation composition")
 }
 
 ## About Lottie
@@ -24,7 +24,7 @@ can increase rendering cost; check the actual animation on your target devices.
 
 ## Installation
 
-Add the independent [LottieHaishinKit package](https://github.com/HaishinKit/LottieHaishinKit) to your app using SwiftPM, and select its `LottieHaishinKit` product. It depends on the upcoming HaishinKit 2.4.0 SDK and Airbnb’s `Lottie` product. The development package pins the SDK revision until 2.4.0 is released.
+Add the independent [LottieScreenObjects package](https://github.com/HaishinKit/LottieScreenObjects) to your app using SwiftPM, and select its `LottieScreenObjects` product. It depends on the upcoming HaishinKit 2.4.0 SDK and Airbnb’s `Lottie` product. The development package pins the SDK revision until 2.4.0 is released.
 
 ## Add an animation
 
@@ -32,7 +32,7 @@ Add the independent [LottieHaishinKit package](https://github.com/HaishinKit/Lot
 import Foundation
 import HaishinKit
 import Lottie
-import LottieHaishinKit
+import LottieScreenObjects
 
 @ScreenActor
 func addAnimation(to mixer: MediaMixer, json: Data) async throws -> LottieScreenObject {
